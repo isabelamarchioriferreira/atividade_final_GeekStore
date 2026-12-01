@@ -1,0 +1,208 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: white;
+}
+
+header{
+    background: #b30000;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1{
+    font-size: 32px;
+}
+
+nav ul{
+    list-style: none;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover{
+    color: #ffd700;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.titulo-secao{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.titulo-secao p{
+    color: #cccccc;
+    margin-top: 5px;
+}
+
+button{
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    background: #b30000;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+button:hover{
+    background: #e60000;
+}
+
+.pesquisa{
+    margin-bottom: 25px;
+}
+
+.pesquisa input{
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #1d1d1d;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th{
+    background: #b30000;
+    color: white;
+    padding: 15px;
+}
+
+td{
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+td img{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+tr:hover{
+    background: #2a2a2a;
+}
+
+#mensagemVazia{
+    margin-top: 20px;
+    text-align: center;
+    color: #bbbbbb;
+}
+
+dialog{
+    width: 500px;
+    max-width: 90%;
+    margin: auto;
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    background: #202020;
+    color: white;
+}
+
+dialog::backdrop{
+    background: rgba(0,0,0,.7);
+}
+
+dialog h2{
+    margin-bottom: 20px;
+}
+
+form label{
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+form input,
+form select,
+form textarea{
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+textarea{
+    resize: none;
+}
+
+fieldset{
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #555;
+}
+
+fieldset input{
+    width: auto;
+}
+
+fieldset label{
+    display: inline;
+    margin-right: 15px;
+}
+
+.acoes{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.cancelar{
+    background: #666666;
+}
+
+.cancelar:hover{
+    background: #888888;
+}
+
+.btn-editar{
+    background: #1565c0;
+}
+
+.btn-editar:hover{
+    background: #1e88e5;
+}
+
+.btn-excluir{
+    background: #b30000;
+}
+
+.btn-excluir:hover{
+    background: #e60000;
+}
