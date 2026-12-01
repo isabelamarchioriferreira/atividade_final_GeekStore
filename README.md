@@ -27,6 +27,10 @@ A Marvel Store é uma aplicação web para gerenciamento de produtos do universo
 
 ![Wireframe Painel Administrativo](documentacao/wireframe_admin.png)
 
+### Logo
+
+![Logo](img/logo.png)
+
 ## Configuração do Banco
 
 1. Inicie o Apache e o MySQL pelo XAMPP.
